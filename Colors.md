@@ -1,4 +1,4 @@
-## Edit the color pallete
+## Edit the color palette
 1. Open [`src/theme/variables.scss`](https://github.com/dgarcia360/NEMPay/blob/master/src/theme/variables.scss) to edit the color palette.
 
 ```
