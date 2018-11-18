@@ -1,3 +1,4 @@
+## Edit the color pallete
 1. Open [`src/theme/variables.scss`](https://github.com/dgarcia360/NEMPay/blob/master/src/theme/variables.scss) to edit the color palette.
 
 ```
@@ -9,5 +10,6 @@
 	dark:       #222
     );
 ```
+## Edit the stylesheet
 
-Note: Specific changes require to overwrite the stylesheet.
+Specific changes require to overwrite the [app stylesehet](https://github.com/dgarcia360/NEMPay/blob/master/src/app/app.scss).
