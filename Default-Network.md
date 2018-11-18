@@ -1,3 +1,7 @@
+NEMPay allows compiling apps that use NEM's MAINNET or TESTNET by changing a line of code.
+
+## Changing the network 
+
 1. Open [`src/app/`](https://github.com/dgarcia360/NEMPay/tree/master/src/app) and open [`app.component.ts`](https://github.com/dgarcia360/NEMPay/blob/master/src/app/app.component.ts).
 
 ```
