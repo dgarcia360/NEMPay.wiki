@@ -11,12 +11,12 @@ An example of use case is the creation of an app to transfer assets such as tick
 
 Run ionic serve in a terminal from the project root.
 
-Clone this repository
+1. Clone this repository
 
 ```sh
 git clone https://github.com/dgarcia360/NEMPay
 ```
-Install ionic and cordova
+2. Install ionic and cordova
 
 ```sh
 npm install -g ionic
@@ -26,13 +26,13 @@ npm install -g ionic
 npm install -g cordova
 ```
 
-Install required packages
+3. Install required packages
 
 ```sh
 npm install
 ```
 
-Run ionic serve in a terminal to open the project in the browser.
+4. Run ionic serve in a terminal to open the project in the browser.
 
 ```sh
 ionic serve
