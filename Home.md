@@ -49,9 +49,6 @@ NEMPay is developed with Ionic.
 | [Android](https://en.wikipedia.org/wiki/Android_(operating_system)) | \>= 5.0.0 |
 | [iOS](https://en.wikipedia.org/wiki/IOS) | \>= 9.3.5 |
 
-Remark that [Windows Phone](https://en.wikipedia.org/wiki/Windows_Phone) is not supported yet.
-
-
 # Usage
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
