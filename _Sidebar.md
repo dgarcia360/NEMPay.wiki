@@ -1,0 +1,12 @@
+  * [Home](https://github.com/dgarcia360/NEMPay/wiki)
+  * [Installation](https://github.com/dgarcia360/NEMPay/wiki/Installation)
+  * [Customization](https://github.com/dgarcia360/NEMPay/wiki/Colors)
+    * [Colors](https://github.com/dgarcia360/NEMPay/wiki/Colors)
+    * [Logo](https://github.com/dgarcia360/NEMPay/wiki/Logo)
+    * [Icon](https://github.com/dgarcia360/NEMPay/wiki/Icon)
+    * [Title](https://github.com/dgarcia360/NEMPay/wiki/Title)
+    * [Splash](https://github.com/dgarcia360/NEMPay/wiki/Splash)
+    * [Languages](https://github.com/dgarcia360/NEMPay/wiki/Languages)
+    * [Default network](https://github.com/dgarcia360/NEMPay/wiki/Default-Network)
+
+  * [Deploy](https://github.com/dgarcia360/NEMPay/wiki/Deploy)
