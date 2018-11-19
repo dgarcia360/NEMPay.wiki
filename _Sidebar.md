@@ -10,3 +10,9 @@
     * [Default network](https://github.com/dgarcia360/NEMPay/wiki/Default-Network)
 
 * [Deploy](https://github.com/dgarcia360/NEMPay/wiki/Deploy)
+* [Community](https://github.com/dgarcia360/NEMPay#collaborators)
+    * [Contributing](https://github.com/dgarcia360/NEMPay/blob/master/CONTRIBUTING.md)
+    * [Contributors](https://github.com/dgarcia360/NEMPay#collaborators)
+    * [Code of conduct](https://github.com/dgarcia360/NEMPay/blob/master/CODE_OF_CONDUCT.md)
+* [Support](https://github.com/dgarcia360/NEMPay/blob/master/CONTRIBUTING.md#bug-reports)
+* [LICENSE](https://github.com/dgarcia360/NEMPay/blob/master/LICENSE.md)
