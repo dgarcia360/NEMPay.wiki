@@ -7,36 +7,6 @@ Distributed as an open source solution, organizations and individuals can take a
 An example of use case is the creation of an app to transfer assets such as tickets, coupons, stocks or even share representation, cutting costs of acquisition, as there is no need to code a new app.
 
 
-## Installation
-
-Run ionic serve in a terminal from the project root.
-
-1. Clone this repository
-
-```sh
-git clone https://github.com/dgarcia360/NEMPay
-```
-2. Install ionic and cordova
-
-```sh
-npm install -g ionic
-```
-
-```sh
-npm install -g cordova
-```
-
-3. Install required packages
-
-```sh
-npm install
-```
-
-4. Run ionic serve in a terminal to open the project in the browser.
-
-```sh
-ionic serve
-```
 ## Ionic
 NEMPay is developed with Ionic.
 
