@@ -1,8 +1,19 @@
 # Introduction
 
-**NEMPay** is a mobile app to transfer [NEM mosaics](https://blog.nem.io/mosaics-and-namespaces-2/) easily.
+**NEMPay** is a mobile app to transfer [NEM mosaics](https://blog.nem.io/mosaics-and-namespaces-2/) easily. Distributed as an open-source solution, it can be customized to create apps that transfer assets such as tickets, coupons, stocks or even share representation, cutting costs of acquisition.
 
-Distributed as an open source solution, it can be customized to create apps that transfer assets such as tickets, coupons, stocks or even share representation, cutting costs of acquisition.
+![alt text](https://cdn-images-1.medium.com/max/1600/1*C8i2x0r16n202cBuxyYUpg.png)
+
+### Features
+
+* Create/Import Account
+* View balance
+* Send xem / assets
+* Create bills
+* Address book
+* Scan QR
+* View transactions
+* Share Address
 
 ## Ionic
 NEMPay is developed with Ionic.
@@ -16,7 +27,9 @@ NEMPay is developed with Ionic.
 | [Android](https://en.wikipedia.org/wiki/Android_(operating_system)) | \>= 5.0.0 |
 | [iOS](https://en.wikipedia.org/wiki/IOS) | \>= 9.3.5 |
 
-# Usage
+NEMPay has been developed in Ionic, and currently available for **Android** and **iOS**.
+
+# License
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS
